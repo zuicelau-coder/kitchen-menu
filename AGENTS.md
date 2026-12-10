@@ -1,0 +1,4 @@
+## Updating the family menu
+For each new or revised dish with a supplied photo or recipe link, place its own verified finished-dish photo immediately below the bilingual name. For a video, capture the finished dish from that recipe. Store the image alongside the site so it loads without a social-media login. Link the original recipe and include English cooking notes. For recipe collages, pair the matching finished dish and step photos, both tappable. Reuse the same image wherever that dish appears in the dated menu and Saved Recipes. Familiar dishes without a reference can use the family's text-only layout.
+
+Before publishing, check every edited dish in its intended date, meal, and saved category where applicable. Verify its photo matches the food, its file exists, and each link opens the intended destination. After deployment, open the public page to verify the dish and photo load. Report any unavailable reference or unverified deployment.
